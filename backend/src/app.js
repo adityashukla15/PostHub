@@ -1,9 +1,12 @@
 const express=require('express')
 const multer=require('multer')
 const app=express()
+const cors = require("cors")
 
 const uploadFile=require('./services/storage.service')
 const postModel=require('./models/post.model')
+
+app.use(cors())
 
 app.use(express.json())
 
